@@ -24,10 +24,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Accept Android licenses
-        run: yes | sdkmanager --licenses
+        uses: android-actions/setup-android@v4
 
       - name: Install Android SDK
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
@@ -40,4 +37,3 @@ jobs:
         with:
           name: GM-University-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          
